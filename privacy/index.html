@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="How PlateDry stores settings and timers on your Mac, how to reset local data and how to contact the developer.">
+<title>Privacy policy · PlateDry</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--ink:#102c3d;--body:#334d5a;--teal:#087776;--base:#fff;--wash:#eef8f7;--line:#cde0e3;--key:#bdd2d6}
+@media(prefers-color-scheme:dark){
+:root{--ink:#f1f7f9;--body:#cedce0;--teal:#5cf0db;--base:#101e2c;--wash:#193341;--line:#315160;--key:#557583}}
+body{max-width:48rem;margin:auto;padding:0 clamp(1.25rem,5vw,2.75rem);font:1.055rem/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--body);background:var(--base);overflow-wrap:anywhere}
+header,footer,.brand{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;font-size:.975rem;padding:1.35rem 0}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);margin:2.75rem 0 1rem}
+a{color:var(--teal);text-decoration-thickness:.09em;text-underline-offset:.2em;font-weight:600}
+a:hover{color:var(--ink)}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:5px;border-radius:3px}
+.brand{color:var(--ink);font-size:1.33rem;font-weight:750;text-decoration:none;letter-spacing:-.025em;gap:.45rem}
+h1,h2{color:var(--ink);line-height:1.16;text-wrap:balance;letter-spacing:-.032em}
+h1{font-size:clamp(2.15rem,7vw,3.3rem);margin:2.65rem 0 .8rem}
+h2{font-size:1.36rem;margin:2rem 0 .6rem}
+p{margin:0 0 .85rem}
+.lead{font-size:1.2rem;line-height:1.5;max-width:35em}
+.panel{background:var(--wash);border:1px solid var(--line);border-radius:1rem;padding:1.25rem clamp(1rem,4vw,1.5rem);margin:1.9rem 0}
+.panel h2{margin-top:0}
+.panel :last-child{margin-bottom:0}
+ol{padding-inline-start:1.55rem}
+li+li{margin-top:.7rem}
+li::marker{font-weight:700;color:var(--teal)}
+strong,kbd{color:var(--ink);font-weight:600}
+kbd{font-family:inherit;display:inline-block;font-size:.9em;line-height:1.3;background:var(--base);border:1px solid var(--key);border-bottom-width:2px;padding:.115em .35em;border-radius:.33em}
+@media(forced-colors:active){.panel,kbd{border:1px solid CanvasText}a:focus-visible{outline-color:Highlight}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="../index.html"><img src="data:image/png;base64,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" width="48" height="48" alt="">PlateDry</a>
+<a href="../index.html">Support</a>
+</header>
+<main>
+<h1>Privacy policy</h1>
+<p class="lead">PlateDry 1.0 keeps your filament choices and timer on your Mac. The app sends no data to Greg Stienlet, its developer.</p>
+
+<h2>What stays on your Mac</h2>
+<p>PlateDry saves your last selected profile, drying method, temperature unit, optional dryer limit and reminder preference so you can pick up where you left off. The app keeps your search text in memory while you use it.</p>
+<p>For a timer, PlateDry saves the profile, duration, start and end times, status and a local identifier used to manage the alert. This lets the app restore the countdown after you reopen it. Cancelling the timer or dismissing the finished reminder clears that session.</p>
+
+<section class="panel">
+<h2>Clear your saved settings and timer</h2>
+<p>Open <strong>Help → Privacy Policy</strong> in PlateDry. Choose <strong>Reset Local Data</strong> and confirm. This cancels your reminder and returns the saved settings and selection to their defaults.</p>
+</section>
+
+<h2>Notifications</h2>
+<p>If you allow notifications, macOS can display a reminder containing the filament name. Your notification settings determine whether a preview appears on the Lock Screen. You can turn off alerts in PlateDry’s settings or change permission in <strong>System Settings → Notifications</strong>.</p>
+
+<h2>Advertising and tracking</h2>
+<p>PlateDry 1.0 has no advertising connection, analytics, tracking or user accounts. The catalogue is included with the app. No search, profile choice or timer is sent to an advertising service.</p>
+
+<h2>Websites you choose to visit</h2>
+<p>Selecting a source opens the manufacturer’s website in your usual browser. That site receives the browser request and applies its own privacy policy.</p>
+<p>GitHub Pages hosts these support pages. GitHub records visitor IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub’s explanation of Pages logging</a> and its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. These pages use no analytics scripts, tracking pixels or advertising cookies.</p>
+
+<h2>Support email and privacy requests</h2>
+<p>If you email Greg Stienlet at <a href="mailto:g.stienlet@gmail.com?subject=PlateDry%20privacy">g.stienlet@gmail.com</a>, he uses your email address, message and any attachments to respond and investigate the issue. The email providers involved process your correspondence. Greg keeps it for as long as needed to handle your request and meet any applicable record-keeping obligations.</p>
+<p>Use the same address to ask a question, request a copy or correction of your correspondence, or ask for it to be deleted.</p>
+</main>
+<footer><span>© 2026 Greg Stienlet</span><a href="../index.html">Support</a></footer>
+</body>
+</html>
